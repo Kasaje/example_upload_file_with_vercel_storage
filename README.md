@@ -1,24 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# File Upload with Vercel Storage
+
+This is a [Next.js](https://nextjs.org) project that demonstrates file upload functionality using Vercel Blob Storage. The project is bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Features
+
+- Upload files directly to Vercel Blob Storage.
+- Display a list of uploaded files with their URLs.
+- Built with Next.js App Router and TypeScript.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js (v16 or later)
+- A Vercel account
+- A Vercel Blob Storage token
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Kasaje/example_upload_file_with_vercel_storage.git
+   cd example_upload_file_with_vercel_storage
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env.local` file in the root directory and add your Vercel Blob Storage token:
+
+   ```env
+   BLOB_READ_WRITE_TOKEN=your-vercel-blob-storage-token
+   ```
+
+### Running the Development Server
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Navigate to the homepage.
+2. Select a file using the "Select File" button.
+3. Click the "Upload" button to upload the file to Vercel Blob Storage.
+4. View the uploaded file's URL in the list below the upload form.
 
 ## Learn More
 
